@@ -1,6 +1,6 @@
 ---
 name: Zhome Jellyfin
-version: v2026.11
+version: v2026.12
 slug: zjellyfin
 description: Streaming video
 ingress: true
