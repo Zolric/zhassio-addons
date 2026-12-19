@@ -1,6 +1,6 @@
 ---
 name: Zhome Jenkins
-version: Trixie_2026.10
+version: Trixie_2026.12
 slug: zhomejenkins
 description: Jenkins
 panel_title: Jenkins
