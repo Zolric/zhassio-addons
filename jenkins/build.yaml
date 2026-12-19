@@ -2,4 +2,3 @@
 build_from:
     amd64: ghcr.io/home-assistant/amd64-base-debian:trixie
     aarch64: ghcr.io/home-assistant/aarch64-base-debian:trixie
-    armv8: ghcr.io/home-assistant/armv8-base-debian:trixie
