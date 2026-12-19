@@ -2,7 +2,4 @@
 build_from:
     amd64: ghcr.io/home-assistant/amd64-base-debian:trixie
     aarch64: ghcr.io/home-assistant/aarch64-base-debian:trixie
-    armv7: ghcr.io/home-assistant/armv7-base-debian:trixie
-codenotary:
-  base_image: codenotary@zolric.dev
-  signer: codenotary@zolric.dev
+    armv8: ghcr.io/home-assistant/armv8-base-debian:trixie

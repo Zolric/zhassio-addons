@@ -5,8 +5,5 @@
     "aarch64": "arm64v8/nextcloud:35.0.4",
     "amd64" : "amd64/nextcloud:35.0.4",
     "i386" : "i386/nextcloud:35.0.4"
-  },
-  "codenotary": {
-    "signer": "zolric@gmail.com"
   }
 }
